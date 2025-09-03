@@ -1,0 +1,4 @@
+python-docx
+sentence-transformers
+chromadb
+langchain
